@@ -497,7 +497,7 @@
         .sticker.me {
           order: 3 !important;
         }
-        .sticker[data-card="6"] {
+        .sticker[data-card="5"] {
           order: 4 !important;
         }
         .sticker.me {
@@ -550,16 +550,16 @@
         .sticker[href="#index"] .tag {
           transform: translate(-50%, 4px) rotate(-6deg);
         }
-        .sticker[data-card="0"] .tag {
+        .sticker.tt .tag {
           transform: translate(-50%, 14px) rotate(4deg);
         }
         .sticker[href^="https://dev.to"] .tag {
           transform: translate(-50%, 2px) rotate(-3deg);
         }
-        .sticker[data-card="2"] .tag {
+        .sticker[data-card="0"] .tag {
           transform: translate(-50%, 12px) rotate(7deg);
         }
-        .sticker[data-card="6"] .tag {
+        .sticker[data-card="5"] .tag {
           transform: translate(-50%, -10px) rotate(5deg);
         }
         .sticker.mic .tag {
@@ -1460,6 +1460,30 @@
           </g>
         </symbol>
 
+        <!-- phone playing a short video -->
+        <symbol id="s-tiktok" viewBox="0 0 80 120">
+          <g
+            filter="url(#rough)"
+            stroke="#104E58"
+            stroke-width="3.5"
+            stroke-linejoin="round"
+          >
+            <rect x="6" y="4" width="68" height="112" rx="12" fill="#ABB2C6" />
+            <rect x="13" y="16" width="54" height="84" rx="4" fill="#FBF6EC" />
+            <path d="M32 44 L54 58 L32 72 Z" fill="#EC8366" />
+            <path
+              d="M48 86 v-12 l8 -2 v10"
+              fill="none"
+              stroke-width="2.5"
+              stroke-linecap="round"
+            />
+            <circle cx="45" cy="87" r="3" fill="#104E58" stroke-width="1.5" />
+            <circle cx="53" cy="83" r="3" fill="#104E58" stroke-width="1.5" />
+            <path d="M32 10 h16" stroke-width="3" stroke-linecap="round" />
+            <circle cx="40" cy="108" r="3" fill="#FBF6EC" stroke-width="2" />
+          </g>
+        </symbol>
+
         <!-- embroidery hoop -->
         <symbol id="s-hoop" viewBox="0 0 110 122">
           <g filter="url(#rough)" stroke="#104E58" stroke-width="3.5">
@@ -1741,7 +1765,7 @@
       <a
         class="sticker"
         href="#work"
-        data-card="6"
+        data-card="5"
         data-x="61"
         data-y="5"
         data-row="bottom"
@@ -1753,7 +1777,7 @@
       <a
         class="sticker"
         href="#work"
-        data-card="2"
+        data-card="0"
         data-x="76"
         data-y="10"
         data-row="top"
@@ -1795,15 +1819,16 @@
         ><span class="tag">my path</span></a
       >
       <a
-        class="sticker hide-sm"
-        href="#work"
-        data-card="0"
-        data-x="63"
-        data-y="80"
-        style="width: 92px"
+        class="sticker tt hide-sm"
+        href="https://www.tiktok.com/@lolocoding"
+        target="_blank"
+        rel="noopener"
+        data-x="14"
+        data-y="63"
+        style="width: 70px"
         ><span class="inner"
-          ><svg viewBox="0 0 100 100"><use href="#s-code" /></svg></span
-        ><span class="tag">hackjudge</span></a
+          ><svg viewBox="0 0 80 120"><use href="#s-tiktok" /></svg></span
+        ><span class="tag">my TikTok</span></a
       >
       <a
         class="sticker me"
@@ -2009,29 +2034,22 @@
             <article class="pcard">
               <div
                 class="art"
-                style="background: linear-gradient(135deg, #cfd47d, #abb2c6)"
+                style="background: linear-gradient(135deg, #104e58, #cfd47d)"
               >
-                <svg viewBox="0 0 100 100"><use href="#s-code" /></svg>
+                <svg viewBox="0 0 90 110"><use href="#s-docs" /></svg>
               </div>
               <div class="body">
                 <p class="kind">Built, 2026</p>
-                <h3>hackjudge</h3>
+                <h3>lauren.md</h3>
                 <p>
-                  Runs every hackathon submission in its own disposable sandbox,
-                  then hands the broken builds to a coding agent and reruns
-                  every build to check the fix. The agent never grades its own
-                  work.
+                  A version of me written for AI agents. When someone asks an
+                  assistant about me, it can read my work, my availability, and
+                  rules for quoting me accurately, all from one Markdown file I
+                  keep current.
                 </p>
                 <div class="go">
-                  <a href="https://youtu.be/wF4cn6Io_ek">Walkthrough</a
-                  ><a href="https://github.com/laurenelee/hackjudge">Repo</a
-                  ><a
-                    href="https://dev.to/lolocoding/164-disposable-computers-one-judging-afternoon-and-a-question-nobody-had-time-to-ask-19da"
-                    >Part 1</a
-                  ><a
-                    href="https://dev.to/lolocoding/33-broken-builds-one-agent-on-each-disposable-computer-the-hard-part-was-deciding-what-counts-as-3ipj"
-                    >Part 2</a
-                  >
+                  <a href="https://lauren.md">Visit</a
+                  ><a href="https://lauren.md/index.md">See what agents read</a>
                 </div>
               </div>
             </article>
@@ -2056,28 +2074,6 @@
                   ><a href="https://www.youtube.com/watch?v=PEs34jDCSxY"
                     >Fireside chat</a
                   >
-                </div>
-              </div>
-            </article>
-            <article class="pcard">
-              <div
-                class="art"
-                style="background: linear-gradient(135deg, #104e58, #cfd47d)"
-              >
-                <svg viewBox="0 0 90 110"><use href="#s-docs" /></svg>
-              </div>
-              <div class="body">
-                <p class="kind">Built, 2026</p>
-                <h3>lauren.md</h3>
-                <p>
-                  A version of me written for AI agents. When someone asks an
-                  assistant about me, it can read my work, my availability, and
-                  rules for quoting me accurately, all from one Markdown file I
-                  keep current.
-                </p>
-                <div class="go">
-                  <a href="https://lauren.md">Visit</a
-                  ><a href="https://lauren.md/index.md">See what agents read</a>
                 </div>
               </div>
             </article>
@@ -2158,6 +2154,35 @@
                 <p>How I run a team, written for the people who join mine.</p>
                 <div class="go">
                   <a href="https://github.com/laurenelee/how-i-work">Read it</a>
+                </div>
+              </div>
+            </article>
+            <article class="pcard">
+              <div
+                class="art"
+                style="background: linear-gradient(135deg, #cfd47d, #abb2c6)"
+              >
+                <svg viewBox="0 0 100 100"><use href="#s-code" /></svg>
+              </div>
+              <div class="body">
+                <p class="kind">Built, 2026</p>
+                <h3>hackjudge</h3>
+                <p>
+                  Runs every hackathon submission in its own disposable sandbox,
+                  then hands the broken builds to a coding agent and reruns
+                  every build to check the fix. The agent never grades its own
+                  work.
+                </p>
+                <div class="go">
+                  <a href="https://youtu.be/wF4cn6Io_ek">Walkthrough</a
+                  ><a href="https://github.com/laurenelee/hackjudge">Repo</a
+                  ><a
+                    href="https://dev.to/lolocoding/164-disposable-computers-one-judging-afternoon-and-a-question-nobody-had-time-to-ask-19da"
+                    >Part 1</a
+                  ><a
+                    href="https://dev.to/lolocoding/33-broken-builds-one-agent-on-each-disposable-computer-the-hard-part-was-deciding-what-counts-as-3ipj"
+                    >Part 2</a
+                  >
                 </div>
               </div>
             </article>
@@ -2377,11 +2402,6 @@
                 ><small>Every video below, in one YouTube playlist</small>
               </li>
               <li>
-                <a href="https://youtu.be/wF4cn6Io_ek"
-                  >33 broken builds, one agent each</a
-                ><small>hackjudge walkthrough, 2026</small>
-              </li>
-              <li>
                 <a href="https://www.youtube.com/watch?v=wqlS9YI1IwM"
                   >Zero to Ecosystem</a
                 ><small>DevRelCon New York 2026</small>
@@ -2400,6 +2420,11 @@
                 <a href="https://www.youtube.com/watch?v=wQ3Om3N3h0E"
                   >Midnight LIVE: the Aliit Program</a
                 ><small>2026, host</small>
+              </li>
+              <li>
+                <a href="https://youtu.be/wF4cn6Io_ek"
+                  >33 broken builds, one agent each</a
+                ><small>hackjudge walkthrough, 2026</small>
               </li>
               <li>
                 <a href="https://www.youtube.com/watch?v=CbRw7UFhsTk"
@@ -2472,10 +2497,6 @@
                 ><small>My site for AI agents, served as Markdown</small>
               </li>
               <li>
-                <a href="https://github.com/laurenelee/hackjudge">hackjudge</a
-                ><small>Sandboxed hackathon judging on Fly Sprites</small>
-              </li>
-              <li>
                 <a href="https://midnightntwrk.expert/">Midnight Expert</a
                 ><small>AI agent tooling with compiler verification</small>
               </li>
@@ -2484,6 +2505,10 @@
                   href="https://github.com/laurenelee/midnight-ecosystem-tracker"
                   >midnight-ecosystem-tracker</a
                 ><small>Ecosystem repository activity dashboard</small>
+              </li>
+              <li>
+                <a href="https://github.com/laurenelee/hackjudge">hackjudge</a
+                ><small>Hackathon judging in disposable sandboxes</small>
               </li>
               <li>
                 <a href="https://github.com/laurenelee/how-i-work">how-i-work</a
